@@ -1,0 +1,18 @@
+# MasterEnv configuration
+# Extensions of configuration files to scan in each repo
+config_files = [".env", ".toml", ".ini", ".conf", ".cfg", ".properties", ".yaml", ".yml"]
+
+# Directories to ignore during scanning
+ignored_directories = ["target", ".git", "node_modules", ".idea", ".vscode", "dist", "build", "__pycache__", "MasterEnv", "masterenv", "Tools"]
+
+# Files to exclude from scanning (package manifests, templates, lock files, internal configs)
+excluded_files = [
+    "Cargo.toml", "Cargo.lock",
+    "package.json", "package-lock.json",
+    "go.mod", "go.sum",
+    "pyproject.toml", "poetry.lock",
+    "composer.json", "composer.lock",
+    ".env.example", ".env.sample", ".env.template",
+    "app-config.toml",
+    "config.yaml", "config.yml"
+]

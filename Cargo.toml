@@ -1,0 +1,13 @@
+[package]
+name = "masterenv"
+version = "2.0.0"
+edition = "2021"
+description = "Cross-platform environment variable manager for multi-repo projects"
+authors = ["Martin QUEVAL"]
+
+[dependencies]
+eframe = "0.29"
+clap = { version = "4", features = ["derive"] }
+walkdir = "2"
+toml = "0.8"
+serde = { version = "1", features = ["derive"] }
